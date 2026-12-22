@@ -1,5 +1,9 @@
 # 颱風夜熱線分流員｜數位員工 Skill（AI 劇場 F07）
 
+**熱線分流 AI：來電分類、查派案流程，判斷不了的轉給真人。**
+
+*AI digital employee for hotline triage: classifies calls, looks up the dispatch procedure, and hands silent or unclear calls to the person on duty. (UI and sample data in Traditional Chinese.)*
+
 > **先有雞還是先有蛋？先有 demo，還是先有劇場？**
 > 我們先拍了 AI 劇場 F07《等您先掛》，再把片裡的 AI 員工，做成你自己的 AI 可以裝上的 Skill。
 
